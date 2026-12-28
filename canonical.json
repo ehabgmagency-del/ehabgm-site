@@ -1,0 +1,399 @@
+{
+ "version": "1.1",
+ "generated": "2026-12-28T03:48+02:00",
+ "rule": "One value per fact. status: confirmed (live source), confirmed_personal (his own but not a published business fact), unknown (no source settles it - stays out of pages), rejected (evidence contradicts it).",
+ "facts": {
+  "brand_name": {
+   "value": "EhabGM",
+   "status": "confirmed",
+   "source": "https://www.ehabgm.site (title, 28 Dec 2026)"
+  },
+  "brand_name_ar": {
+   "value": "إيهاب جي إم",
+   "status": "confirmed",
+   "source": "search results for the name, 28 Dec 2026"
+  },
+  "aliases_used_publicly": {
+   "value": [
+    "EhabGM Solutions",
+    "EhabGM Agency",
+    "EhabGM Online Services",
+    "EhabGM & El7elm"
+   ],
+   "status": "confirmed",
+   "source": "ehabgm.site, ehabgm.space, ehabgm.art, ehabgmagency.online titles"
+  },
+  "founder": {
+   "value": "Ehab Mohamed",
+   "status": "confirmed",
+   "source": "https://www.ehabgm.art — المهندس إيهاب محمد"
+  },
+  "city": {
+   "value": "Helwan, Cairo, Egypt",
+   "status": "confirmed",
+   "source": "https://www.ehabgm.space/contact and https://www.ehabgmagency.online"
+  },
+  "street_address": {
+   "value": "شارع منصور، بجوار بن عبد المعبود، حلوان",
+   "status": "confirmed",
+   "source": "https://www.ehabgmagency.online (printing arm address)"
+  },
+  "official_site": {
+   "value": "https://www.ehabgm.site",
+   "status": "confirmed",
+   "source": "live 200, 28 Dec 2026; designated official by the owner's brief"
+  },
+  "live_properties": {
+   "value": [
+    "https://www.ehabgm.site",
+    "https://www.ehabgm.space",
+    "https://www.ehabgm.art",
+    "https://www.ehabgmagency.online",
+    "https://my.trendegm.store",
+    "https://www.delivery-eg.online"
+   ],
+   "status": "confirmed",
+   "source": "HTTP 200 checks, 28 Dec 2026"
+  },
+  "dead_properties": {
+   "value": [
+    "https://www.ehabgm.com",
+    "https://www.ehabgm.online",
+    "https://ehabgm.pro"
+   ],
+   "status": "rejected",
+   "source": "curl HTTP 000, 28 Dec 2026 — must not be linked or listed"
+  },
+  "phone_primary": {
+   "value": "+201022679250",
+   "status": "confirmed",
+   "source": "owner, 28 Dec 2026 + live sites",
+   "whatsapp": true
+  },
+  "official_email": {
+   "value": null,
+   "status": "unknown",
+   "omitted_from_pages": true,
+   "reason": "لا يوجد بريد رسمي مؤكد: ehab@ehabgm.space منشور على الموقع لكن التقرير الخارجي يصفه بالقديم، وehabgm200@gmail.com حساب جوجل شخصي. الصفحات تستخدم واتساب فقط.",
+   "candidates": [
+    "ehab@ehabgm.space",
+    "ehabgm200@gmail.com"
+   ]
+  },
+  "hours": {
+   "value": "Sat–Thu 09:00–21:00",
+   "status": "confirmed",
+   "source": "https://www.ehabgm.space/contact"
+  },
+  "price_android_basic": {
+   "value": "5000 EGP",
+   "status": "confirmed",
+   "source": "https://www.ehabgm.site — باقة التطبيقات الأساسية",
+   "publish_note": "owner must reconfirm before a page states it"
+  },
+  "price_android_advanced": {
+   "value": "7700 EGP",
+   "status": "confirmed",
+   "source": "https://www.ehabgm.site — الباقة المتقدمة: دومين واستضافة سنة + لوحة تحكم",
+   "publish_note": "owner must reconfirm before a page states it"
+  },
+  "printing_arm": {
+   "value": "EhabGM & El7elm / مطبعة الحلم",
+   "status": "confirmed",
+   "source": "https://www.ehabgmagency.online"
+  },
+  "android_app": {
+   "value": "EhabGM Hub",
+   "status": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.aistudio.ehabgmhub.kxtqvn"
+  },
+  "smm_panel": {
+   "value": "TrendEGM — my.trendegm.store",
+   "status": "confirmed",
+   "source": "live 200, 28 Dec 2026"
+  },
+  "social_handles": {
+   "value": [
+    "https://www.facebook.com/ehabgmagency",
+    "https://www.instagram.com/ehabgmagency/",
+    "https://www.tiktok.com/@ehabgmagency",
+    "https://www.youtube.com/@ehabgmagency"
+   ],
+   "status": "confirmed",
+   "source": "linked from https://www.ehabgm.site; account ownership not independently verified"
+  },
+  "other_social_claims": {
+   "value": null,
+   "status": "unknown",
+   "candidates": [
+    "ehabgm1",
+    "ehab.gm1",
+    "ehabgm",
+    "ehabgm0",
+    "Threads",
+    "Bluesky",
+    "Tumblr"
+   ],
+   "question": "الحسابات دي بتاعتك فعلاً؟ اكتب أسماء الحسابات الشغالة بس."
+  },
+  "founding_year": {
+   "value": "2011",
+   "status": "confirmed",
+   "source": "owner, 28 Dec 2026 (Telegram, via main): «منذ ٢٠١١»",
+   "note": "يحسم الخلاف 2016/2019"
+  },
+  "years_experience": {
+   "value": "15",
+   "status": "confirmed",
+   "source": "مشتقة من سنة التأسيس 2011 (2026 − 2011 = 15)، وأكدها المالك ضمنيًا بقوله «منذ 2011»",
+   "derived_from": "founding_year"
+  },
+  "clients_count": {
+   "value": null,
+   "status": "unknown",
+   "omitted_from_pages": true,
+   "reason": "المالك لم يعطِ رقمًا؛ يبقى خارج كل صفحة.",
+   "candidates": [
+    "50",
+    "100",
+    "300",
+    "500"
+   ]
+  },
+  "projects_count": {
+   "value": null,
+   "status": "unknown",
+   "omitted_from_pages": true,
+   "reason": "المالك لم يعطِ رقمًا؛ يبقى خارج كل صفحة.",
+   "candidates": [
+    "200",
+    "500",
+    "1000"
+   ]
+  },
+  "claim_100_ideas": {
+   "value": null,
+   "status": "rejected",
+   "source": "ehabgm.site claim with no independent evidence; left off pages"
+  },
+  "claim_reviews_4_9": {
+   "value": null,
+   "status": "rejected",
+   "source": "cached ehabgm.com — unverifiable; left off pages"
+  },
+  "service_web_design": {
+   "value": "تصميم وبرمجة المواقع والمتاجر",
+   "status": "confirmed",
+   "source": "ehabgm.space /services, ehabgmagency.online"
+  },
+  "service_android": {
+   "value": "تطوير تطبيقات أندرويد وتجهيز النشر على Google Play",
+   "status": "confirmed",
+   "source": "ehabgm.site"
+  },
+  "service_marketing": {
+   "value": "تسويق إلكتروني وإعلانات مدفوعة (Google, Meta)",
+   "status": "confirmed",
+   "source": "ehabgm.space /services"
+  },
+  "service_printing": {
+   "value": "طباعة ودعاية (ديجيتال وأوفست) مع توصيل لكل مصر",
+   "status": "confirmed",
+   "source": "ehabgmagency.online"
+  },
+  "service_design": {
+   "value": "تصميم جرافيك وهوية بصرية",
+   "status": "confirmed",
+   "source": "ehabgm.art, ehabgmagency.online"
+  },
+  "directory_profiles": {
+   "value": [
+    {
+     "url": "https://infoeg.com/cairo/page/832110",
+     "status": "live"
+    },
+    {
+     "url": "https://www.yasteq.com/EG/Cairo/1178139695385738/Ehab-GM-Agency",
+     "status": "listed (403 to bots)"
+    }
+   ],
+   "status": "confirmed",
+   "source": "search + fetch, 28 Dec 2026"
+  },
+  "founding_location_claim": {
+   "value": null,
+   "status": "unknown",
+   "candidates": [
+    "different addresses in the pasted report"
+   ],
+   "question": "العنوان الرسمي اللي نكتبه هو حلوان شارع منصور؟"
+  },
+  "agency_address": {
+   "value": {
+    "locality": "حلوان",
+    "region": "القاهرة",
+    "country": "EG"
+   },
+   "status": "confirmed",
+   "source": "https://www.ehabgm.space/contact — حلوان، القاهرة",
+   "note": "المستوى الوحيد المؤكد للوكالة؛ لا شارع للوكالة"
+  },
+  "printing_address": {
+   "value": "شارع منصور، بجوار بن عبد المعبود، أمام ويسترن يونيون، حلوان",
+   "status": "confirmed",
+   "source": "https://www.ehabgmagency.online"
+  },
+  "addresses_unverified": {
+   "value": null,
+   "status": "unknown",
+   "omitted_from_pages": true,
+   "reason": "عناوين متداولة بلا مصدر حي: 18 شارع غرب حلوان، عزبة الوالدة. لا تُكتب حتى يؤكدها.",
+   "candidates": [
+    "18 شارع غرب حلوان",
+    "عزبة الوالدة"
+   ]
+  },
+  "phone_extra_01284840801": {
+   "value": null,
+   "status": "unknown",
+   "omitted_from_pages": true,
+   "reason": "ظهر في أدلة خارجية فقط (Glotels/BizLaza)؛ غير مؤكد.",
+   "candidates": [
+    "01284840801"
+   ]
+  },
+  "islamic_app": {
+   "value": null,
+   "status": "rejected",
+   "reason": "islamic.app.ehabgm.com يحل إلى 162.4.84.248 لكن HTTPS لا يستجيب (000). التطبيق غير قابل للوصول ولا يُذكر.",
+   "source": "DNS + curl, 28 Dec 2026"
+  },
+  "trendegm_android_app": {
+   "value": null,
+   "status": "excluded",
+   "reason": "com.aistudio.trendegm.smmapp ليس له صفحة على Google Play (لم يتم العثور على الصفحة). لا يُدرج في البيانات المنظمة.",
+   "source": "play.google.com, 28 Dec 2026"
+  },
+  "ehabgm_hub_package": {
+   "value": "com.aistudio.ehabgmhub.kxtqvn",
+   "status": "confirmed",
+   "source": "https://play.google.com/store/apps/details?id=com.aistudio.ehabgmhub.kxtqvn — EhabGM Hub"
+  },
+  "storefront_ehab_shop": {
+   "value": [
+    "https://ehab.shop",
+    "https://ehabgm.myeasyorders.com"
+   ],
+   "status": "confirmed",
+   "source": "both live 200 with identical title 'EhabGM Shop', 28 Dec 2026",
+   "note": "نفس المتجر على EasyOrders؛ كونه المتجر الحالي الرسمي يحتاج تأكيده"
+  },
+  "portfolio_prices_archived": {
+   "value": null,
+   "status": "unknown",
+   "omitted_from_pages": true,
+   "reason": "أسعار قديمة في أرشيف الموقع القديم: لوجو من 500، هوية من 2,000، طباعة من 300. غير حالية.",
+   "candidates": [
+    "500",
+    "2,000",
+    "300"
+   ]
+  },
+  "partner_statuses": {
+   "value": null,
+   "status": "rejected",
+   "omitted_from_pages": true,
+   "reason": "لا يحمل أي اعتماد رسمي من Google أو Meta أو TikTok أو YouTube؛ هو معلن يدير حملات. أي ادعاء باعتماد ممنوع.",
+   "source": "owner clarification 28 Dec 2026"
+  },
+  "forbidden_claims": {
+   "value": [
+    {
+     "id": "google_partner",
+     "label": "Google Partner / شريك جوجل / معتمد من جوجل",
+     "status": "rejected",
+     "reason": "ادعاء اعتماد أو نتيجة غير مدعوم؛ يعرّض حسابات الإعلانات للتعليق"
+    },
+    {
+     "id": "meta_partner",
+     "label": "Meta Business Partner / شريك ميتا أو فيسبوك",
+     "status": "rejected",
+     "reason": "ادعاء اعتماد أو نتيجة غير مدعوم؛ يعرّض حسابات الإعلانات للتعليق"
+    },
+    {
+     "id": "tiktok_partner",
+     "label": "TikTok for Business Partner / شريك تيك توك",
+     "status": "rejected",
+     "reason": "ادعاء اعتماد أو نتيجة غير مدعوم؛ يعرّض حسابات الإعلانات للتعليق"
+    },
+    {
+     "id": "youtube_partner",
+     "label": "YouTube Partner / شريك يوتيوب",
+     "status": "rejected",
+     "reason": "ادعاء اعتماد أو نتيجة غير مدعوم؛ يعرّض حسابات الإعلانات للتعليق"
+    },
+    {
+     "id": "official_partner",
+     "label": "شريك معتمد / شريك رسمي / Official Partner",
+     "status": "rejected",
+     "reason": "ادعاء اعتماد أو نتيجة غير مدعوم؛ يعرّض حسابات الإعلانات للتعليق"
+    },
+    {
+     "id": "refund_guarantee",
+     "label": "ضمان استرداد / استرداد كامل / ضمان استرجاع",
+     "status": "rejected",
+     "reason": "ادعاء اعتماد أو نتيجة غير مدعوم؛ يعرّض حسابات الإعلانات للتعليق"
+    },
+    {
+     "id": "results_guarantee",
+     "label": "نتائج مضمونة (بصيغة الوعد لا النفي)",
+     "status": "rejected",
+     "reason": "ادعاء اعتماد أو نتيجة غير مدعوم؛ يعرّض حسابات الإعلانات للتعليق"
+    },
+    {
+     "id": "clients_500_claim",
+     "label": "+500 عميل أو مشروع",
+     "status": "rejected",
+     "reason": "ادعاء اعتماد أو نتيجة غير مدعوم؛ يعرّض حسابات الإعلانات للتعليق"
+    },
+    {
+     "id": "projects_1000_claim",
+     "label": "+1000 مشروع أو عميل",
+     "status": "rejected",
+     "reason": "ادعاء اعتماد أو نتيجة غير مدعوم؛ يعرّض حسابات الإعلانات للتعليق"
+    }
+   ],
+   "status": "rejected",
+   "source": "brief + scan 28 Dec 2026"
+  },
+  "advertising_practice": {
+   "value": "يدير حملات إعلانية على Google وMeta (فيسبوك وإنستجرام) وTikTok",
+   "status": "confirmed",
+   "source": "owner clarification via main 28 Dec 2026 + live service pages ehabgm.space/ar/services/tiktok-ads/egypt and /digital-ads/egypt",
+   "note": "هذه هي الصيغة الصحيحة. لا تُستخدم كلمة partner أو معتمد أو certified أو أي شعار اعتماد."
+  },
+  "phones_all": {
+   "value": [
+    {
+     "number": "+201022679250",
+     "whatsapp": true,
+     "primary": true
+    },
+    {
+     "number": "+201140057253",
+     "whatsapp": false
+    },
+    {
+     "number": "+201131416213",
+     "whatsapp": false
+    },
+    {
+     "number": "+201131416214",
+     "whatsapp": false
+    }
+   ],
+   "status": "confirmed",
+   "source": "owner, 28 Dec 2026 (أربعة أرقام، الأول واتساب)"
+  }
+ }
+}
